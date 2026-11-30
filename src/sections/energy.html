@@ -1,0 +1,78 @@
+<section class="energy-section" id="energia" aria-labelledby="energy-title">
+  <div class="explorer-section section-width">
+    <div class="explorer-copy">
+      <h2 id="energy-title">Energía solar.<br /><em>Agua en movimiento.</em></h2>
+      <p class="explorer-lead">
+        Del sol al agua. Seguí cómo los paneles alimentan el sistema de bombeo y cómo el agua
+        asciende desde el pozo hasta el tanque.
+      </p>
+      <ol class="energy-sequence">
+        <li><span>01</span>Los paneles captan la energía del sol.</li>
+        <li><span>02</span>El controlador alimenta el motor.</li>
+        <li><span>03</span>Las etapas impulsan el agua.</li>
+        <li><span>04</span>La tubería lleva el agua al tanque.</li>
+      </ol>
+      <div class="explorer-part-detail">
+        <h3 id="energy-detail-title">Paneles solares</h3>
+        <p id="energy-detail-text"></p>
+      </div>
+      <label class="select-label" for="energy-part">EXPLORÁ EL CIRCUITO</label
+      ><select id="energy-part" aria-label="Elegir componente del bombeo solar"></select>
+      <button class="primary-btn energy-action" id="energy-start" aria-pressed="false">
+        <svg viewBox="0 0 24 24" aria-hidden="true">
+          <path d="M12 3v9M7 5a8 8 0 1 0 10 0" /></svg
+        ><span id="energy-action">Iniciar bombeo</span>
+      </button>
+      <button class="text-btn" data-open-reference="solar">
+        Ver la referencia con paneles solares
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 19 19 5M5 5h14v14" /></svg>
+      </button>
+      <p class="explorer-note">
+        Después de perforar e instalar la bomba, la energía solar pone el agua en movimiento. El
+        conjunto sigue la imagen de referencia; la cantidad de paneles es ilustrativa.
+      </p>
+    </div>
+    <div class="explorer-view energy-view">
+      <div class="explorer-top">
+        <span>CIRCUITO DE BOMBEO SOLAR</span
+        ><button class="outline-control" id="board-open" aria-pressed="false">Abrir tablero</button>
+      </div>
+      <div class="explorer-canvas">
+        <canvas
+          id="energy-canvas"
+          tabindex="0"
+          aria-label="Bombeo solar en 3D: paneles, estructura, tablero, controlador, cable, motor, bomba y tanque."
+        ></canvas>
+        <div class="explorer-fallback" id="energy-fallback" hidden>
+          El visor 3D no está disponible. Explorá el circuito con el selector de componentes.
+        </div>
+        <span class="explorer-label" id="energy-selected-label">Paneles solares</span>
+        <div class="scene-tools">
+          <button id="energy-zoom-in" aria-label="Acercar circuito solar">+</button
+          ><button id="energy-zoom-out" aria-label="Alejar circuito solar">−</button
+          ><button id="energy-reset" aria-label="Restablecer cámara del circuito">
+            <svg viewBox="0 0 24 24" aria-hidden="true">
+              <path d="M4 10a8 8 0 1 1 1 8M4 4v6h6" />
+            </svg>
+          </button>
+        </div>
+        <div class="energy-legend">
+          <span><i class="energy-dot"></i>Energía solar</span
+          ><span><i class="water-dot"></i>Agua</span>
+        </div>
+      </div>
+      <p class="energy-depth-caption">
+        Vista comprimida · Bomba a 160 m / pozo de 180 m en el esquema
+      </p>
+      <div class="energy-status">
+        <span class="energy-led off" id="energy-led"></span
+        ><span id="energy-state">Sistema listo · bomba detenida</span>
+      </div>
+      <p class="energy-footnote">
+        Paneles → controlador → motor. Agua → bomba → tubería → tanque. El esquema no determina
+        potencia, caudal ni autonomía: el equipo y las protecciones se definen para cada
+        instalación.
+      </p>
+    </div>
+  </div>
+</section>

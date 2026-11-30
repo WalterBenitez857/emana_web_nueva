@@ -1,0 +1,785 @@
+<!doctype html>
+<html lang="es-AR" data-visor="pozo">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <meta name="robots" content="noindex">
+    <meta name="theme-color" content="#166c79" />
+    <meta
+      name="description"
+      content="Una experiencia 3D de Emana: perforación de 180 m, encamisado hasta 30 m y bomba a 160 m. Explorá el recorrido desde las fracturas del basalto hasta la canilla."
+    />
+    <title>Del subsuelo a la canilla — Emana</title>
+    <link rel="stylesheet" href="/src/styles.css" />
+    <link rel="stylesheet" href="/src/site/visor.css" />
+  </head>
+  <body>
+    <a class="skip" href="#experiencia">Saltar a la experiencia</a>
+    <header class="header">
+      <a class="brand" href="#inicio" aria-label="Emana Perforaciones, inicio"
+        ><span class="brand-symbol" aria-hidden="true"
+          ><svg viewBox="0 0 36 46">
+            <path
+              d="M18 2C13 11 3 21 3 30a15 15 0 0 0 30 0C33 21 23 11 18 2Z"
+              fill="currentColor"
+              stroke="none"
+            />
+            <path
+              d="M10 29c0 7 6 12 13 8"
+              stroke="white"
+              stroke-width="2.5"
+              fill="none"
+            /></svg></span
+        ><span class="brand-type"
+          ><span class="brand-name">EMANA</span><span class="brand-sub">PERFORACIONES</span></span
+        ></a
+      >
+      <nav aria-label="Navegación principal">
+        <a class="nav-active" href="#experiencia">La experiencia</a
+        ><a href="#maquina">Nuestra máquina</a><a href="#energia">Bombeo solar</a
+        ><a href="#subsuelo">El subsuelo</a><a href="#bomba">La bomba</a>
+      </nav>
+      <a class="header-cta" href="#componentes"
+        >Conocé la instalación <span aria-hidden="true">↗</span></a
+      >
+    </header>
+    <nav class="mobile-explorer-nav section-width" aria-label="Explorar en 3D">
+      <a href="/experiencia-3d/?vista=maquina" target="_top">Nuestra máquina <span aria-hidden="true">↗</span></a>
+      <a href="/bombeo-solar/" target="_top">Bombeo solar <span aria-hidden="true">↗</span></a>
+    </nav>
+    <main id="inicio">
+      <section class="hero section-width" id="experiencia" aria-labelledby="hero-title">
+        <div class="intro">
+          <div class="eyebrow">
+            <span class="tiny-line"></span> LO QUE NO SE VE, AHORA SE ENTIENDE
+          </div>
+          <h1 id="hero-title">Del subsuelo<br />a la <em>canilla.</em></h1>
+          <p class="lead">
+            Un viaje al interior de la tierra. Explorá cómo una perforación se convierte en agua en
+            movimiento.
+          </p>
+          <div class="intro-meta">
+            <span><i class="dot"></i> Misiones, Argentina</span><span>Experiencia 3D</span>
+          </div>
+          <div class="key-measures" aria-label="Medidas del esquema de referencia">
+            <div>
+              <strong>30<span> m</span></strong
+              ><small>Encamisado</small>
+            </div>
+            <div>
+              <strong>160<span> m</span></strong
+              ><small>Bomba</small>
+            </div>
+            <div>
+              <strong>180<span> m</span></strong
+              ><small>Perforación</small>
+            </div>
+          </div>
+          <div class="control-panel">
+            <div class="panel-heading">
+              <span>EXPLORÁ EL PROCESO</span><span class="small-tag" id="stage-count">05 / 05</span>
+            </div>
+            <div class="steps" role="group" aria-label="Etapas del proceso">
+              <button data-step="0">
+                <span class="step-num">01</span><span>Conocer el terreno</span
+                ><span class="step-arrow">↗</span>
+              </button>
+              <button data-step="1">
+                <span class="step-num">02</span><span>Perforar hasta 180 m</span
+                ><span class="step-arrow">↗</span>
+              </button>
+              <button data-step="2">
+                <span class="step-num">03</span><span>Encamisar hasta 30 m</span
+                ><span class="step-arrow">↗</span>
+              </button>
+              <button data-step="3">
+                <span class="step-num">04</span><span>Instalar la bomba a 160 m</span
+                ><span class="step-arrow">↗</span>
+              </button>
+              <button data-step="4" class="active" aria-pressed="true">
+                <span class="step-num">05</span><span>Seguir el recorrido del agua</span
+                ><span class="step-arrow">↗</span>
+              </button>
+            </div>
+            <div class="settings">
+              <div class="setting">
+                <span>Etiquetas de la instalación</span
+                ><button
+                  id="labels-toggle"
+                  class="switch on"
+                  role="switch"
+                  aria-checked="true"
+                  aria-label="Mostrar etiquetas de la instalación"
+                ></button>
+              </div>
+              <div class="setting">
+                <span>Fracturas con agua</span
+                ><button
+                  id="fractures-toggle"
+                  class="switch on"
+                  role="switch"
+                  aria-checked="true"
+                  aria-label="Mostrar fracturas con agua"
+                ></button>
+              </div>
+              <div class="setting">
+                <span
+                  >Abrir canilla
+                  <span class="setting-hint" id="flow-hint">y activar bomba</span></span
+                ><button
+                  id="water-toggle"
+                  class="switch on"
+                  role="switch"
+                  aria-checked="true"
+                  aria-label="Abrir canilla y activar la bomba en la demostración"
+                ></button>
+              </div>
+            </div>
+            <button id="play" class="primary-btn">
+              <svg viewBox="0 0 24 24" aria-hidden="true">
+                <path d="m9 5 11 7-11 7Z" /></svg
+              ><span>Ver todo el proceso</span><span class="button-duration">30 s</span>
+            </button>
+          </div>
+          <p class="left-caption">
+            <svg viewBox="0 0 24 24" aria-hidden="true">
+              <circle cx="12" cy="12" r="8" />
+              <path d="M12 10v6m0-9v1" /></svg
+            >Esquema de referencia · No es un cálculo de instalación.
+          </p>
+        </div>
+        <div class="scene-wrap" id="scene-wrap">
+          <div class="viewer-top">
+            <span class="viewer-kicker"><i class="dot"></i> INSTALACIÓN · 180 METROS</span>
+            <div class="segmented" role="group" aria-label="Vista del sistema">
+              <button class="selected" id="cut-view" aria-pressed="true">Corte del terreno</button
+              ><button id="system-view" aria-pressed="false">Solo instalación</button>
+            </div>
+          </div>
+          <div class="canvas-frame" id="main-frame">
+            <canvas
+              id="world"
+              tabindex="0"
+              aria-label="Instalación 3D: PVC de 0 a 30 metros, bomba a 160 y fondo del pozo a 180. Arrastrá para girar o usá las flechas del teclado."
+            ></canvas>
+            <div id="main-fallback" class="fallback" hidden>
+              <div class="fallback-art"></div>
+              <p>
+                La vista 3D no está disponible en este navegador. Podés seguir explorando el proceso
+                y sus referencias.
+              </p>
+            </div>
+            <div class="labels" id="world-labels"></div>
+            <div class="depth-overlay" id="depth-overlay" aria-hidden="true"></div>
+            <div class="scene-loading" id="loading">
+              <span></span>Abriendo una ventana al subsuelo…
+            </div>
+            <div class="scene-tools">
+              <button id="zoom-in" title="Acercar" aria-label="Acercar">+</button
+              ><button id="zoom-out" title="Alejar" aria-label="Alejar">−</button
+              ><button id="reset-view" title="Restablecer vista" aria-label="Restablecer vista">
+                ↺</button
+              ><button
+                id="fullscreen"
+                title="Pantalla completa"
+                aria-label="Ver en pantalla completa"
+              >
+                ⛶
+              </button>
+            </div>
+            <div class="scene-legend">
+              <span class="legend-mark"></span><span>Agua en las fracturas del basalto</span>
+            </div>
+            <div class="camera-choices" role="group" aria-label="Acercamientos">
+              <button data-camera="general" class="selected" aria-pressed="true">General</button
+              ><button data-camera="casing" aria-pressed="false">Encamisado</button
+              ><button data-camera="pump" aria-pressed="false">Bomba</button
+              ><button data-camera="tap" aria-pressed="false">Canilla</button>
+            </div>
+            <div class="hotspot-card" id="hotspot-card" hidden>
+              <button id="close-hotspot" aria-label="Cerrar detalle">×</button
+              ><span class="eyebrow">CADA PARTE TIENE UNA FUNCIÓN</span>
+              <h3></h3>
+              <p></p>
+            </div>
+          </div>
+          <div class="stage-detail" aria-live="polite">
+            <div class="stage-status">
+              <span class="flow-indicator" id="flow-indicator"></span
+              ><span id="stage-title">De las fracturas a la canilla</span>
+            </div>
+            <p id="stage-desc">
+              El agua ingresa a la bomba y asciende por la tubería hasta la superficie.
+            </p>
+            <div class="progress-row">
+              <label for="timeline">RECORRIDO</label
+              ><input
+                id="timeline"
+                type="range"
+                min="0"
+                max="1000"
+                value="1000"
+                aria-label="Progreso del recorrido"
+              /><span id="timeline-value">100%</span>
+            </div>
+          </div>
+          <div class="viewer-foot">
+            <span>↔ Arrastrá para girar · + / − para acercar</span
+            ><span>Equipo y diámetros ampliados para visualizar.</span>
+          </div>
+        </div>
+      </section>
+      <section class="casing-highlight section-width" aria-labelledby="casing-title">
+        <span class="highlight-index">UN DETALLE ESENCIAL</span>
+        <div>
+          <h2 id="casing-title">
+            El encamisado termina a 30 m.<br /><em>La perforación continúa.</em>
+          </h2>
+          <p>
+            El PVC CL10 cubre solo el tramo superior. De 30 a 180 m, este esquema muestra el pozo
+            abierto en la roca.
+          </p>
+        </div>
+        <div class="depth-comparison">
+          <div class="comparison-labels"><span>0 m</span><span>30 m</span><span>180 m</span></div>
+          <div class="comparison-track"><span></span></div>
+          <div class="comparison-caption">
+            <span>Encamisado</span><span>Perforación en roca</span>
+          </div>
+        </div>
+      </section>
+      <section class="process section-width" id="proceso" aria-labelledby="process-title">
+        <div class="section-heading">
+          <div>
+            <div class="eyebrow">
+              <span class="tiny-line"></span> CADA ETAPA CONECTA CON LA SIGUIENTE
+            </div>
+            <h2 id="process-title">Así empieza<br />el recorrido del agua.</h2>
+          </div>
+          <p>
+            Elegí un paso para verlo en la escena.<br />Desde la perforación hasta la salida final.
+          </p>
+        </div>
+        <div class="process-grid">
+          <button class="process-card" data-goto="1">
+            <div class="card-picture" data-thumb="1">
+              <span>01</span><span class="picture-caption">180 m</span
+              ><canvas class="step-preview" data-preview="1" aria-hidden="true"></canvas>
+            </div>
+            <div class="card-content">
+              <h3>Perforación<span>↗</span></h3>
+              <p>Se atraviesan las capas hasta el fondo del pozo representado.</p>
+              <span class="card-link">Explorar esta etapa</span>
+            </div></button
+          ><button class="process-card" data-goto="2">
+            <div class="card-picture" data-thumb="2">
+              <span>02</span><span class="picture-caption">0–30 m</span
+              ><canvas class="step-preview" data-preview="2" aria-hidden="true"></canvas>
+            </div>
+            <div class="card-content">
+              <h3>Encamisado<span>↗</span></h3>
+              <p>El PVC CL10 se instala únicamente en el tramo superior.</p>
+              <span class="card-link">Explorar esta etapa</span>
+            </div></button
+          ><button class="process-card" data-goto="3">
+            <div class="card-picture" data-thumb="3">
+              <span>03</span><span class="picture-caption">160 m</span
+              ><canvas class="step-preview" data-preview="3" aria-hidden="true"></canvas>
+            </div>
+            <div class="card-content">
+              <h3>Instalación<span>↗</span></h3>
+              <p>Descienden el equipo, la tubería, la válvula y el cable.</p>
+              <span class="card-link">Explorar esta etapa</span>
+            </div></button
+          ><button class="process-card" data-goto="4">
+            <div class="card-picture" data-thumb="4">
+              <span>04</span><span class="picture-caption">En movimiento</span
+              ><canvas class="step-preview" data-preview="4" aria-hidden="true"></canvas>
+            </div>
+            <div class="card-content">
+              <h3>Funcionamiento<span>↗</span></h3>
+              <p>De las fracturas a la bomba; de la tubería a la canilla.</p>
+              <span class="card-link">Explorar esta etapa</span>
+            </div>
+          </button>
+        </div>
+        <p class="technical-note">
+          Las profundidades y los componentes corresponden al esquema suministrado. El diseño real
+          requiere evaluación del terreno, ensayos y selección del equipo.
+          <a href="#fuentes">Ver alcance y referencias ↗</a>
+        </p>
+      </section>
+      <section class="geology-section" id="subsuelo" aria-labelledby="geology-title">
+        <div class="section-width geology-inner">
+          <div class="geology-copy">
+            <div class="eyebrow">
+              <span class="tiny-line"></span> UNA MIRADA MÁS PROFUNDA · MISIONES
+            </div>
+            <h2 id="geology-title">
+              El agua encuentra<br />su camino en<br /><em>las fracturas.</em>
+            </h2>
+            <p>
+              El perfil de referencia continúa más allá de este pozo. Explorá sus unidades, desde la
+              superficie hasta el basalto profundo.
+            </p>
+            <div class="geology-message">
+              <span>i</span>
+              <p>
+                El pozo de la experiencia termina a <b>180 m</b>. Los estratos inferiores se
+                muestran solo como contexto geológico.
+              </p>
+            </div>
+            <button class="text-btn light" id="open-geology-reference">
+              Ver lámina de referencia <span>↗</span>
+            </button>
+          </div>
+          <div class="geology-explorer">
+            <div
+              class="geology-chart"
+              id="geology-chart"
+              aria-label="Perfil geológico de referencia y alcance del pozo de 180 metros"
+            >
+              <div class="geo-chart-head">
+                <span>PERFIL REFERENCIAL</span><span>PROFUNDIDAD</span>
+              </div>
+              <div class="geo-column">
+                <div
+                  class="geo-band"
+                  data-band="0"
+                  style="top: 0%; height: 1.4286%; --rock: #573322"
+                ></div>
+                <div
+                  class="geo-band"
+                  data-band="1"
+                  style="top: 1.4286%; height: 2.8571%; --rock: #aa562c"
+                ></div>
+                <div
+                  class="geo-band"
+                  data-band="2"
+                  style="top: 4.2857%; height: 4.2857%; --rock: #855538"
+                ></div>
+                <div
+                  class="geo-band"
+                  data-band="3"
+                  style="top: 8.5714%; height: 20%; --rock: #656152"
+                ></div>
+                <div
+                  class="geo-band"
+                  data-band="4"
+                  style="top: 28.5714%; height: 28.5714%; --rock: #384448"
+                ></div>
+                <div
+                  class="geo-band"
+                  data-band="5"
+                  style="top: 57.1429%; height: 28.5714%; --rock: #2e3c42"
+                ></div>
+                <div
+                  class="geo-band"
+                  data-band="6"
+                  style="top: 85.7143%; height: 14.2857%; --rock: #202c34"
+                ></div>
+                <div class="geo-well">
+                  <div class="geo-casing"></div>
+                  <div class="geo-pump"></div>
+                  <span class="geo-bottom">180 m · Fin del pozo</span>
+                </div>
+                <span class="geo-surface">0 m</span><span class="geo-deep">&gt;300 m</span>
+              </div>
+              <div class="geo-graph-note">No representa una columna de agua libre.</div>
+            </div>
+            <div class="geology-units" role="group" aria-label="Unidades del perfil estratigráfico">
+              <button class="geo-unit" data-layer="0" aria-pressed="false">
+                <span class="geo-swatch" style="--rock: #573322"></span
+                ><span class="geo-unit-copy"
+                  ><small>0–5 m</small><strong>Suelo orgánico</strong
+                  ><span>Suelo vegetal con materia orgánica y raíces.</span></span
+                ><span class="geo-arrow">↗</span></button
+              ><button class="geo-unit" data-layer="1" aria-pressed="false">
+                <span class="geo-swatch" style="--rock: #aa562c"></span
+                ><span class="geo-unit-copy"
+                  ><small>5–15 m</small><strong>Limo arcilloso</strong
+                  ><span>Material rojizo a marrón; arcillas y limos.</span></span
+                ><span class="geo-arrow">↗</span></button
+              ><button class="geo-unit" data-layer="2" aria-pressed="false">
+                <span class="geo-swatch" style="--rock: #855538"></span
+                ><span class="geo-unit-copy"
+                  ><small>15–30 m</small><strong>Saprolito / alteración</strong
+                  ><span>Basalto muy alterado, con fragmentos meteorizados.</span></span
+                ><span class="geo-arrow">↗</span></button
+              ><button class="geo-unit" data-layer="3" aria-pressed="false">
+                <span class="geo-swatch" style="--rock: #656152"></span
+                ><span class="geo-unit-copy"
+                  ><small>30–100 m</small><strong>Basalto alterado</strong
+                  ><span>Conserva estructuras de la roca y presenta fracturas.</span></span
+                ><span class="geo-arrow">↗</span></button
+              ><button class="geo-unit active" data-layer="4" aria-pressed="true">
+                <span class="geo-swatch" style="--rock: #384448"></span
+                ><span class="geo-unit-copy"
+                  ><small>100–200 m</small><strong>Basalto fracturado</strong
+                  ><span>Las discontinuidades pueden conducir y almacenar agua.</span></span
+                ><span class="geo-arrow">↗</span></button
+              ><button class="geo-unit" data-layer="5" aria-pressed="false">
+                <span class="geo-swatch" style="--rock: #2e3c42"></span
+                ><span class="geo-unit-copy"
+                  ><small>200–300 m</small><strong>Basalto muy fracturado</strong
+                  ><span
+                    >Mayor fracturación en el perfil suministrado; no es una garantía de
+                    caudal.</span
+                  ></span
+                ><span class="geo-arrow">↗</span></button
+              ><button class="geo-unit" data-layer="6" aria-pressed="false">
+                <span class="geo-swatch" style="--rock: #202c34"></span
+                ><span class="geo-unit-copy"
+                  ><small>&gt;300 m</small><strong>Basalto masivo</strong
+                  ><span>Tramo mayor a 300 m, con fracturas profundas y discontinuas.</span></span
+                ><span class="geo-arrow">↗</span>
+              </button>
+            </div>
+          </div>
+        </div>
+        <p class="geology-disclaimer section-width">
+          Perfil referencial basado en la lámina suministrada. Los espesores, las fracturas y la
+          presencia de agua varían según el lugar. No se atribuye una zona de producción
+          garantizada.
+        </p>
+      </section>
+      <section
+        class="components-section section-width"
+        id="componentes"
+        aria-labelledby="components-title"
+      >
+        <div class="section-heading">
+          <div>
+            <div class="eyebrow"><span class="tiny-line"></span> UNA INSTALACIÓN, UN SISTEMA</div>
+            <h2 id="components-title">Cada pieza.<br />Una función.</h2>
+          </div>
+          <p>Los componentes del esquema,<br />conectados en una sola experiencia.</p>
+        </div>
+        <div class="equipment-grid">
+          <button class="equipment-card" data-hotspot="control">
+            <span class="equipment-number">01</span
+            ><span class="equipment-meta">Control y automatización</span>
+            <h3>Tablero de protección</h3>
+            <p>Protección del equipo y gestión del funcionamiento en superficie.</p>
+            <span class="equipment-link">Ubicar en el sistema <b>↗</b></span></button
+          ><button class="equipment-card" data-hotspot="casing">
+            <span class="equipment-number">02</span><span class="equipment-meta">0–30 m</span>
+            <h3>Encamisado PVC CL10</h3>
+            <p>Revestimiento del tramo superior; no llega hasta la bomba.</p>
+            <span class="equipment-link">Ubicar en el sistema <b>↗</b></span></button
+          ><button class="equipment-card" data-hotspot="riser">
+            <span class="equipment-number">03</span><span class="equipment-meta">PPN de 1″</span>
+            <h3>Tubería de impulsión</h3>
+            <p>Conduce el agua desde la descarga de la bomba hasta la superficie.</p>
+            <span class="equipment-link">Ubicar en el sistema <b>↗</b></span></button
+          ><button class="equipment-card" data-hotspot="joins">
+            <span class="equipment-number">04</span
+            ><span class="equipment-meta">1″ · Unión de tubería</span>
+            <h3>Cuplas galvanizadas</h3>
+            <p>Vinculan los tramos de la columna de impulsión.</p>
+            <span class="equipment-link">Ubicar en el sistema <b>↗</b></span></button
+          ><button class="equipment-card" data-hotspot="valve">
+            <span class="equipment-number">05</span
+            ><span class="equipment-meta">Sobre la bomba</span>
+            <h3>Válvula de retención</h3>
+            <p>Limita el retorno del agua cuando el equipo se detiene.</p>
+            <span class="equipment-link">Ubicar en el sistema <b>↗</b></span></button
+          ><button class="equipment-card" data-hotspot="pump">
+            <span class="equipment-number">06</span
+            ><span class="equipment-meta">3 HP · Trifásica · 160 m</span>
+            <h3>Bomba sumergible</h3>
+            <p>Conjunto de cuerpo hidráulico y motor, representado de forma esquemática.</p>
+            <span class="equipment-link">Ubicar en el sistema <b>↗</b></span></button
+          ><button class="equipment-card" data-hotspot="cable">
+            <span class="equipment-number">07</span><span class="equipment-meta">3 × 6 mm²</span>
+            <h3>Cable sumergible</h3>
+            <p>Recorre la instalación desde el tablero hasta la conexión del motor.</p>
+            <span class="equipment-link">Ubicar en el sistema <b>↗</b></span></button
+          ><button class="equipment-card" data-hotspot="tap">
+            <span class="equipment-number">08</span
+            ><span class="equipment-meta">Tipo canilla · Superficie</span>
+            <h3>Llave de paso</h3>
+            <p>Controla la salida del agua. En la demo también detiene el bombeo.</p>
+            <span class="equipment-link">Ubicar en el sistema <b>↗</b></span>
+          </button>
+        </div>
+        <p class="technical-note">
+          La potencia, la tubería y el cable se presentan como datos del esquema, no como una
+          recomendación de dimensionamiento. El cableado y la puesta a tierra deben definirse para
+          el equipo y la instalación reales. <a href="#fuentes">Referencias ↗</a>
+        </p>
+      </section>
+      <section class="pump-section" id="bomba" aria-labelledby="pump-title">
+        <div class="pump-inner section-width">
+          <div class="pump-copy">
+            <div class="eyebrow"><span class="tiny-line"></span> EL CORAZÓN DEL SISTEMA</div>
+            <h2 id="pump-title">La fuerza que<br />pone el agua<br /><em>en movimiento.</em></h2>
+            <p>
+              Un eje transmite el movimiento. Los impulsores entregan energía al agua. Los difusores
+              la conducen de una etapa a la siguiente.
+            </p>
+            <div class="component-detail" id="component-detail" aria-live="polite">
+              <span class="part-index">11</span>
+              <div>
+                <span class="part-material">PC + GF · SEGÚN EL DESPIECE</span>
+                <h3>Impulsor</h3>
+                <p>
+                  Gira con el eje y transmite energía al agua, desde el centro hacia la periferia.
+                </p>
+              </div>
+            </div>
+            <label class="select-label" for="part-select">EXPLORAR COMPONENTE</label
+            ><select id="part-select" aria-label="Elegir una de las 24 piezas del despiece"></select
+            ><button class="text-btn" id="parts-open">
+              Consultar las 24 piezas <span>↗</span>
+            </button>
+          </div>
+          <div class="pump-visual">
+            <div class="pump-view-head">
+              <span>HIDRÁULICA · ST / RP / FPS</span>
+              <div class="segmented dark" role="group" aria-label="Vista de la bomba">
+                <button data-pump-mode="assembled" class="selected" aria-pressed="true">
+                  Armada</button
+                ><button data-pump-mode="cut" aria-pressed="false">En corte</button
+                ><button data-pump-mode="exploded" aria-pressed="false">Despiece</button>
+              </div>
+            </div>
+            <div class="pump-canvas-frame">
+              <canvas
+                id="pump-canvas"
+                tabindex="0"
+                aria-label="Reconstrucción 3D del conjunto hidráulico, con vistas armada, en corte y despiece. Arrastrá para girar."
+              ></canvas>
+              <div id="pump-labels" class="labels"></div>
+              <div id="pump-fallback" class="fallback" hidden>
+                La vista 3D necesita WebGL. Podés consultar todas las piezas en el selector.
+              </div>
+              <span class="pump-annotation"
+                ><span>24</span> piezas en el despiece de referencia</span
+              >
+            </div>
+            <div class="pump-view-footer">
+              <span>↔ Arrastrá para girar</span
+              ><span>Hidráulica · Motor no incluido en esta vista</span>
+            </div>
+          </div>
+        </div>
+        <p class="pump-disclaimer section-width">
+          Reconstrucción visual basada en el despiece de referencia. No es un CAD certificado ni
+          identifica una variante exacta de fabricante. Las dimensiones, los detalles internos y las
+          funciones de algunos apoyos son orientativos.
+        </p>
+      </section>
+
+      <section class="well-guide section-width" id="detalles" aria-labelledby="well-guide-title">
+        <div class="well-guide-intro">
+          <h2 id="well-guide-title">Cómo leer el esquema del pozo</h2>
+          <p>
+            Estas profundidades corresponden al ejemplo del visor. Cada pozo requiere su propia
+            evaluación.
+          </p>
+          <dl class="well-guide-depths">
+            <div><dt>Fin del encamisado</dt><dd>30 m</dd></div>
+            <div><dt>Ubicación de la bomba</dt><dd>160 m</dd></div>
+            <div><dt>Fondo del pozo</dt><dd>180 m</dd></div>
+          </dl>
+          <button type="button" class="well-guide-reference" id="open-install-reference" aria-haspopup="dialog">
+            Ver esquema de instalación
+            <svg viewBox="0 0 24 24" aria-hidden="true">
+              <path d="M6 18 18 6M8 6h10v10" />
+            </svg>
+          </button>
+        </div>
+        <section class="well-faq" aria-labelledby="well-faq-title">
+          <h3 id="well-faq-title">Preguntas sobre el pozo</h3>
+          <details open>
+            <summary>¿Qué incluye el servicio de perforación?</summary>
+            <p>
+              Realizamos la perforación y la entregamos equipada y lista para funcionar. Incluye
+              bomba, protecciones, automatización y los componentes necesarios según cada proyecto.
+            </p>
+          </details>
+          <details>
+            <summary>¿En cuánto tiempo puedo tener mi pozo listo?</summary>
+            <p>
+              La perforación y la puesta en marcha pueden completarse en 24 horas, según las
+              condiciones del terreno y el alcance del trabajo. Al evaluar tu proyecto, te
+              confirmamos el plazo previsto para la obra.
+            </p>
+          </details>
+          <details>
+            <summary>¿Qué profundidad y diámetro necesita mi pozo?</summary>
+            <p>
+              Se definen según las características del terreno y la necesidad de agua de tu
+              proyecto. Realizamos perforaciones de 4,5 y 7 pulgadas de diámetro y te asesoramos
+              sobre el diseño del pozo.
+            </p>
+          </details>
+          <details>
+            <summary>¿Puedo usar una bomba con energía solar?</summary>
+            <p>
+              Sí. Ofrecemos sistemas de bombeo solares y convencionales. Evaluamos la disponibilidad
+              de energía y el uso que le vas a dar al agua para definir la opción adecuada.
+            </p>
+          </details>
+          <details>
+            <summary>¿Se puede recuperar un pozo que ya existe?</summary>
+            <p>
+              Contamos con un servicio de recuperación de pozos que incluye sondeo de perforaciones
+              y sustitución de bombas. Primero evaluamos el estado del pozo para definir qué
+              trabajos necesita.
+            </p>
+          </details>
+          <details>
+            <summary>¿Para qué sirve medir el nivel del agua del pozo?</summary>
+            <p>
+              La medición del nivel hidráulico permite conocer a qué profundidad se encuentra el
+              agua. Esa información ayuda a definir la instalación del equipo de bombeo y a evaluar
+              el funcionamiento del pozo.
+            </p>
+          </details>
+          <details>
+            <summary>¿Hacen pozos para hogares, campos y empresas?</summary>
+            <p>
+              Sí. Trabajamos para hogares, el sector agrícola, hoteles, cabañas e industrias.
+              Adaptamos la perforación y el sistema de bombeo a las necesidades de cada proyecto.
+            </p>
+          </details>
+        </section>
+      </section>
+      <section class="closing section-width">
+        <div class="closing-line"></div>
+        <span class="eyebrow">EMANA PERFORACIONES</span>
+        <h2>De lo profundo<br />a lo <em>cotidiano.</em></h2>
+        <button id="restart-bottom">Volver a recorrer el proceso <span>↗</span></button>
+        <p>Ahora podés ver todo lo que sucede antes de abrir la canilla.</p>
+      </section>
+    </main>
+    <footer class="footer section-width">
+      <a class="brand" href="#inicio" aria-label="Emana, volver al inicio"
+        ><span class="brand-symbol" aria-hidden="true"
+          ><svg viewBox="0 0 36 46">
+            <path
+              d="M18 2C13 11 3 21 3 30a15 15 0 0 0 30 0C33 21 23 11 18 2Z"
+              fill="currentColor"
+              stroke="none"
+            />
+            <path
+              d="M10 29c0 7 6 12 13 8"
+              stroke="white"
+              stroke-width="2.5"
+              fill="none"
+            /></svg></span
+        ><span class="brand-type"
+          ><span class="brand-name">EMANA</span><span class="brand-sub">PERFORACIONES</span></span
+        ></a
+      >
+      <p>Del subsuelo a la canilla.<br />Una experiencia para mirar más allá.</p>
+      <details id="fuentes">
+        <summary>Referencias y alcance <span>+</span></summary>
+        <div class="source-list">
+          <p>
+            Las profundidades, los materiales y las unidades geológicas provienen de las dos láminas
+            de Emana suministradas para esta experiencia. Se conservaron como un caso de referencia,
+            no como datos de una perforación verificada.
+          </p>
+          <button class="source-button" data-open-reference="install">
+            Lámina 1 · Instalación de 180 m ↗</button
+          ><button class="source-button" data-open-reference="geology">
+            Lámina 2 · Perfil estratigráfico ↗
+          </button>
+          <p>
+            Se distingue la profundidad del equipo, el alcance del encamisado y el fondo del pozo.
+            El motor, los diámetros, la longitud visual de la bomba, el agua y la separación de las
+            uniones están simplificados. No se garantiza potabilidad, caudal, sumergencia ni
+            adecuación eléctrica.
+          </p>
+          <a
+            href="https://www.usgs.gov/water-science-school/science/aquifers-and-groundwater"
+            target="_blank"
+            rel="noopener noreferrer"
+            >[1] USGS · Acuíferos y agua subterránea ↗</a
+          ><a
+            href="https://www.rotorpump.com/pdf/Manual-de-instalacion-Rotor-Pump.pdf"
+            target="_blank"
+            rel="noopener noreferrer"
+            >[2] Rotor Pump · Manual de instalación de bombas sumergibles ↗</a
+          >
+          <p>
+            Las fuentes describen principios generales; no certifican el esquema suministrado. La
+            reconstrucción del despiece no es un modelo CAD de fabricación ni identifica una
+            variante exacta de 3 HP.
+          </p>
+          <a href="https://sael.net/plane-of-focus/" target="_blank" rel="noopener noreferrer"
+            >Referencia de interacción · The Plane of Focus, SAEL ↗</a
+          >
+          <p>
+            Diseño y código independientes. Marca presentada como identificador tipográfico; no
+            sustituye el archivo vectorial oficial.
+          </p>
+        </div>
+      </details>
+    </footer>
+    <dialog id="parts-dialog">
+      <div class="dialog-head">
+        <div>
+          <div class="eyebrow">ST / RP / FPS · REFERENCIA VISUAL</div>
+          <h2>Las 24 piezas, una por una.</h2>
+        </div>
+        <button id="parts-close" aria-label="Cerrar listado de piezas">×</button>
+      </div>
+      <p>
+        Numeración y materiales tomados de tu lámina. Los manguitos, las arandelas y los apoyos se
+        explican de manera orientativa: hace falta documentación del modelo exacto para validar su
+        montaje.
+      </p>
+      <div class="table-scroll">
+        <table>
+          <thead>
+            <tr>
+              <th>N.º</th>
+              <th>Componente</th>
+              <th>Material de la lámina</th>
+              <th>Función</th>
+            </tr>
+          </thead>
+          <tbody id="parts-table"></tbody>
+        </table>
+      </div>
+      <div class="dialog-footer">
+        Conjunto hidráulico · Sin especificaciones de potencia, caudal o profundidad atribuidas.
+      </div>
+      <details class="original-reference">
+        <summary>Comparar con el despiece original que compartiste <span>+</span></summary>
+        <img
+          src="/assets/despiece-original.jpg"
+          alt="Lámina original ST/RP/FPS, con las 24 piezas numeradas y sus materiales. Vista explotada suministrada por el usuario."
+          loading="lazy"
+          width="928"
+          height="1649"
+        />
+      </details>
+    </dialog>
+
+    <dialog id="reference-dialog" aria-labelledby="reference-title" aria-describedby="reference-caption">
+      <div class="dialog-head">
+        <div>
+          <div class="eyebrow">DOCUMENTACIÓN VISUAL DE REFERENCIA</div>
+          <h2 id="reference-title">Esquema de instalación</h2>
+        </div>
+        <button id="reference-close" aria-label="Cerrar referencia">×</button>
+      </div>
+      <p id="reference-caption"></p>
+      <img id="reference-image" alt="" width="1024" height="1536" />
+    </dialog>
+    <div class="sr-only" id="explorer-status" role="status" aria-live="polite"></div>
+    <div id="toast" class="toast" role="status" hidden></div>
+    <noscript
+      ><div class="noscript">
+        Activá JavaScript para explorar los modelos 3D. Los textos, el perfil y las explicaciones
+        siguen disponibles.
+      </div></noscript
+    >
+    <script type="module" src="/src/app.js"></script>
+  </body>
+</html>

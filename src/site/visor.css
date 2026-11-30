@@ -1,0 +1,185 @@
+html[data-visor] {
+  --ink: #123c46;
+  --paper: #f7fbfc;
+  scroll-padding-top: 12px;
+}
+[data-visor] body { overflow: hidden; }
+[data-visor] body > .header,
+[data-visor] body > .mobile-explorer-nav,
+[data-visor] body > .footer,
+[data-visor] main > section { display: none; }
+[data-visor="pozo"] #experiencia { display: grid; padding-top: 12px; }
+[data-visor="pozo"] #experiencia .intro h1,
+[data-visor="pozo"] #experiencia .intro > .eyebrow,
+[data-visor="pozo"] #experiencia .intro > .lead,
+[data-visor="pozo"] #experiencia .intro-meta { display: none; }
+[data-visor="pozo"] body > .footer { display: block; margin-block: 0; }
+[data-visor="pozo"] body > .footer > :not(#fuentes) { display: none; }
+[data-visor="pozo"] .casing-highlight,
+[data-visor="pozo"] #subsuelo { display: revert; }
+[data-visor="pozo"] main > .well-guide { display: grid; }
+[data-visor="maquina"] #maquina { display: grid; padding-top: 10px; }
+[data-visor="bomba"] #bomba { display: block; padding-top: 14px; }
+[data-visor="solar"] #energia { display: block; padding-top: 8px; }
+[data-visor] .section-width { width: calc(100% - 18px); max-width: 1240px; margin-inline: auto; }
+[data-visor="solar"] #energia .explorer-section { padding-top: 12px; }
+[data-visor="solar"] #energia .explorer-copy h2 { color: var(--ink); }
+@media (max-width: 720px) {
+  [data-visor] .section-width { width: calc(100% - 10px); }
+}
+
+@font-face {
+  font-family: Manrope;
+  src: url("/media/manrope.woff2") format("woff2");
+  font-style: normal;
+  font-weight: 400 800;
+  font-display: swap;
+}
+
+.well-guide {
+  display: grid;
+  grid-template-columns: minmax(0, 0.85fr) minmax(0, 1.25fr);
+  align-items: start;
+  gap: clamp(24px, 5vw, 64px);
+  padding-block: clamp(42px, 7vw, 92px);
+  font-family: Manrope, Arial, sans-serif;
+}
+.well-guide-intro {
+  padding: clamp(24px, 3.5vw, 48px);
+  border-radius: 16px;
+  background: var(--emana-teal) url("/media/ondas.svg") no-repeat right top / 100% auto;
+  color: #fff;
+}
+.well-guide-intro h2 {
+  font-size: clamp(27px, 3.5vw, 46px);
+  font-weight: 750;
+  line-height: 1.12;
+  letter-spacing: -0.035em;
+  text-wrap: balance;
+}
+.well-guide-intro p {
+  max-width: 44ch;
+  margin-top: 14px;
+  color: var(--emana-mist);
+  font-size: 15px;
+}
+.well-guide-depths { margin: 26px 0; }
+.well-guide-depths > div {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  padding: 11px 0;
+  border-top: 1px solid #ffffff40;
+}
+.well-guide-depths > div:last-child { border-bottom: 1px solid #ffffff40; }
+.well-guide-depths dt { color: var(--emana-mist); font-size: 14px; }
+.well-guide-depths dd {
+  margin: 0;
+  color: #fff;
+  font-size: 21px;
+  font-weight: 800;
+  font-variant-numeric: tabular-nums;
+  white-space: nowrap;
+}
+.well-guide-reference {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  min-height: 44px;
+  padding: 9px 15px;
+  border: 0;
+  border-radius: 999px;
+  background: var(--emana-cyan);
+  color: var(--emana-night);
+  font-size: 14px;
+  font-weight: 800;
+  text-align: left;
+}
+.well-guide-reference:hover { background: #79d6e3; }
+.well-guide-reference:focus-visible { outline-color: #fff; }
+.well-guide-reference svg {
+  width: 17px;
+  height: 17px;
+  flex: 0 0 17px;
+}
+
+.well-faq h3 {
+  margin: 0 0 14px;
+  color: var(--ink);
+  font-size: clamp(21px, 2.3vw, 29px);
+  font-weight: 800;
+  letter-spacing: -0.025em;
+}
+.well-faq details {
+  border-bottom: 1px solid #c9e2e8;
+  color: var(--ink);
+}
+.well-faq details:first-of-type { border-top: 1px solid #c9e2e8; }
+.well-faq details[open] { background: var(--emana-mist); }
+.well-faq summary {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 14px;
+  min-height: 61px;
+  padding: 13px 14px;
+  list-style: none;
+  cursor: pointer;
+  font-size: 15px;
+  font-weight: 800;
+  line-height: 1.45;
+}
+.well-faq summary::-webkit-details-marker { display: none; }
+.well-faq summary:hover, .well-faq details[open] summary { color: var(--emana-teal); }
+.well-faq summary::after {
+  content: "";
+  flex: 0 0 29px;
+  height: 29px;
+  border-radius: 50%;
+  background:
+    linear-gradient(var(--emana-teal), var(--emana-teal)) center / 12px 2px no-repeat,
+    linear-gradient(var(--emana-teal), var(--emana-teal)) center / 2px 12px no-repeat,
+    #deeff3;
+}
+.well-faq details[open] summary::after {
+  background-size: 12px 2px, 0 0, auto;
+  background-color: #c8e9ef;
+}
+.well-faq p {
+  max-width: 70ch;
+  margin: 0;
+  padding: 0 49px 17px 14px;
+  color: #385762;
+  font-size: 14px;
+  line-height: 1.7;
+}
+.well-faq p a { color: var(--emana-teal); text-decoration: underline; }
+
+#reference-dialog[data-in-frame] {
+  position: fixed;
+  inset: var(--reference-dialog-center) 0 auto;
+  max-height: var(--reference-dialog-height);
+  margin: 0 auto;
+  transform: translateY(-50%);
+}
+
+@media (max-width: 760px) {
+  [data-visor="pozo"] #experiencia {
+    display: flex;
+    flex-direction: column;
+    grid-template-columns: minmax(0, 1fr);
+    align-items: stretch;
+  }
+  [data-visor="pozo"] #experiencia .intro,
+  [data-visor="pozo"] #experiencia .scene-wrap {
+    width: 100%;
+    max-width: 100%;
+    min-width: 0;
+  }
+  [data-visor="pozo"] #experiencia .left-caption {
+    white-space: normal;
+  }
+  .well-guide { grid-template-columns: 1fr; }
+  .well-faq p { padding-right: 14px; }
+}

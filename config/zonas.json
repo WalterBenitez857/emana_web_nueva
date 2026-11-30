@@ -1,0 +1,9 @@
+[
+  {"id":"jose-antunez","provincia":"Misiones","nombre":"Noroeste y Nordeste","localidades":["Iguazú","Eldorado","Montecarlo","Cainguás","Gral. Manuel Belgrano","San Pedro","Guaraní","25 de Mayo"],"punto":[70.2,35.5],"asesor":{"nombre":"José Antúnez","cargo":"Asesor comercial · Noroeste y Nordeste"}},
+  {"id":"alberto-sosa","provincia":"Misiones","nombre":"Sureste","localidades":["Concepción","Leandro N. Alem","Oberá","San Javier","Colonia Alicia","Colonia Primavera"],"punto":[63.1,63.2],"asesor":{"nombre":"Alberto Sosa","cargo":"Asesor comercial · Sureste"}},
+  {"id":"facundo-wasilczyk","provincia":"Misiones","nombre":"Suroeste (Jardín América / Posadas / Apóstoles)","localidades":["Jardín América","Hipólito de Irigoyen","Santo Pipó","Colonia Polana","San Martín","Posadas","Apóstoles","Azara"],"punto":[43.7,60.0],"asesor":{"nombre":"Facundo Wasilczyk","cargo":"Asesor comercial · Suroeste"}},
+  {"id":"fernando-sosa","provincia":"Misiones","nombre":"Suroeste (Garupá / San Ignacio / Candelaria)","localidades":["Garupá","Fachinal","Cerro Corá","Santa Ana","San Ignacio","Profundidad","Candelaria","San José"],"punto":[41.8,71.3],"asesor":{"nombre":"Fernando Sosa","cargo":"Asesor comercial · Suroeste"}},
+  {"id":"antonio-aguiar","provincia":"Misiones","nombre":"Suroeste (Puerto Rico / Capioví / Bonpland)","localidades":["Puerto Rico","Garuhapé","Capioví","Puerto Leoni","Ruiz de Montoya","Bonpland","Tres Capones"],"punto":[26.8,70.6],"asesor":{"nombre":"Antonio Aguiar","cargo":"Asesor comercial · Suroeste"}},
+  {"id":"corrientes-norte","provincia":"Corrientes","nombre":"Norte de Corrientes","localidades":["Corrientes","Ituzaingó","Gobernador Virasoro","Santo Tomé"],"punto":null,"asesor":null},
+  {"id":"corrientes-sur","provincia":"Corrientes","nombre":"Sur de Corrientes","localidades":["Mercedes","Paso de los Libres","Monte Caseros"],"punto":null,"asesor":null}
+]

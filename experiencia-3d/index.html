@@ -1,0 +1,57 @@
+<!doctype html>
+<html lang="es-AR">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="theme-color" content="#166c79" />
+    <meta
+      name="description"
+      content="Explorá en 3D un pozo de referencia de 180 metros, la perforadora de Emana y una bomba sumergible."
+    />
+    <title>Experiencia 3D | Emana Perforaciones</title>
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <script type="module" src="/src/site/main.js"></script>
+  </head>
+  <body data-page="/experiencia-3d/">
+    <!-- emana:header -->
+    <main id="contenido" class="shell page">
+      <div class="page-heading">
+        <h1>Del subsuelo a la canilla.</h1>
+        <p class="lede">
+          Recorré las etapas de una perforación y explorá el equipo y la bomba por separado.
+        </p>
+      </div>
+      <nav class="viewer-nav" aria-label="Vistas de la experiencia">
+        <a data-view="pozo" href="/experiencia-3d/?vista=pozo">Pozo e instalación</a>
+        <a data-view="maquina" href="/experiencia-3d/?vista=maquina">Perforadora Emana</a>
+        <a data-view="bomba" href="/experiencia-3d/?vista=bomba">Bomba sumergible</a>
+      </nav>
+      <iframe
+        allow="fullscreen"
+        class="viewer"
+        data-visor="experiencia"
+        title="Visor 3D de Emana"
+      ></iframe>
+      <noscript
+        ><p>
+          Activá JavaScript para explorar el modelo. El esquema de referencia muestra un pozo de 180
+          m, con encamisado de 0 a 30 m y bomba a 160 m.
+        </p></noscript
+      >
+      <div class="section actions">
+        <a class="button button-outline" href="/bombeo-solar/"
+          >Conocer el bombeo solar
+          <svg width="20" height="20" viewBox="0 0 24 24" aria-hidden="true">
+            <circle cx="12" cy="12" r="4" />
+            <path d="M12 2v3m0 14v3M2 12h3m14 0h3M5 5l2 2m10 10 2 2M5 19l2-2M17 7l2-2" /></svg></a
+        ><a class="button" href="/zonas/"
+          >Consultar por mi zona
+          <svg width="20" height="20" viewBox="0 0 24 24" aria-hidden="true">
+            <path d="M20 10c0 5-8 10-8 10S4 15 4 10a8 8 0 1 1 16 0Z" />
+            <circle cx="12" cy="10" r="2.5" /></svg
+        ></a>
+      </div>
+    </main>
+    <!-- emana:footer -->
+  </body>
+</html>

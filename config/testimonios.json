@@ -1,0 +1,63 @@
+[
+  {
+    "id": "elegir-la-perforacion",
+    "titulo": "Elegir cómo resolver el problema del agua",
+    "cita": "La opción que nos dio Emana, entre todas las que buscamos, fue la mejor.",
+    "segundoCita": 0,
+    "foto": "/media/testimonios/elegir-la-perforacion.webp",
+    "video": "/media/testimonios/elegir-la-perforacion.mp4",
+    "formato": "horizontal",
+    "destacado": true
+  },
+  {
+    "id": "agua-para-la-escuela",
+    "titulo": "Agua para la escuela y la comunidad",
+    "cita": "Este servicio tan esencial para la comunidad como el agua.",
+    "segundoCita": 35.7,
+    "foto": "/media/testimonios/agua-para-la-escuela.webp",
+    "video": "/media/testimonios/agua-para-la-escuela.mp4",
+    "formato": "vertical",
+    "destacado": true,
+    "nombre": "Julia, directora de la Escuela 759"
+  },
+  {
+    "id": "orgullo-de-la-comunidad",
+    "titulo": "Una perforación para la comunidad",
+    "cita": "Ahora podemos tener suficiente agua.",
+    "segundoCita": 33.9,
+    "foto": "/media/testimonios/orgullo-de-la-comunidad.webp",
+    "video": "/media/testimonios/orgullo-de-la-comunidad.mp4",
+    "formato": "vertical",
+    "destacado": true
+  },
+  {
+    "id": "la-necesidad-no-espera",
+    "titulo": "La decisión de buscar agua",
+    "cita": "La necesidad no espera.",
+    "segundoCita": 0,
+    "foto": "/media/testimonios/la-necesidad-no-espera.webp",
+    "video": "/media/testimonios/la-necesidad-no-espera.mp4",
+    "formato": "vertical",
+    "destacado": false
+  },
+  {
+    "id": "cuando-falta-agua",
+    "titulo": "Cuando falta el agua",
+    "cita": "No teníamos más agua.",
+    "segundoCita": 0.55,
+    "foto": "/media/testimonios/cuando-falta-agua.webp",
+    "video": "/media/testimonios/cuando-falta-agua.mp4",
+    "formato": "vertical",
+    "destacado": false
+  },
+  {
+    "id": "una-recomendacion",
+    "titulo": "Una recomendación que llevó a la obra",
+    "cita": "Me recomendaron esta empresa.",
+    "segundoCita": 4.05,
+    "foto": "/media/testimonios/una-recomendacion.webp",
+    "video": "/media/testimonios/una-recomendacion.mp4",
+    "formato": "vertical",
+    "destacado": false
+  }
+]

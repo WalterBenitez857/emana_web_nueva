@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="es-AR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#166c79">
+  <meta name="description" content="Buscá tu localidad en Misiones o Corrientes y consultá con Micaela para que te derive al asesor de tu zona.">
+  <title>Atención por zona | Emana Perforaciones</title>
+  <link rel="icon" type="image/svg+xml" href="/favicon.svg">
+  <script type="module" src="/src/site/main.js"></script>
+  <script type="module" src="/src/site/zones.js"></script>
+</head>
+<body data-page="/zonas/">
+  <!-- emana:header -->
+  <main id="contenido" class="shell page">
+    
+<div class="page-heading"><h1>Encontrá quién te asesora.</h1><p class="lede">Seleccioná una zona en el mapa o buscá tu localidad. Micaela recibe tu consulta y te deriva al asesor de la zona.</p></div>
+<div class="zones-grid">
+  <form class="card zones-card" id="form-zona">
+    <div class="field"><label for="provincia">Provincia</label><select id="provincia" name="provincia" required><option value="">Seleccioná provincia</option><option>Misiones</option><option>Corrientes</option></select></div>
+    <div class="field"><label for="localidad">Localidad</label><select id="localidad" name="localidad" disabled required><option value="">Seleccioná una localidad</option></select></div>
+    <div class="field" id="otra-campo" hidden><label for="otra-localidad">Nombre de tu localidad</label><input id="otra-localidad" maxlength="80" minlength="2" disabled></div>
+    <div class="advisor" aria-live="polite">
+      <span class="avatar" id="avatar-placeholder"><svg width="20" height="20" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="8" r="3.5"/><path d="M5 20v-1a7 7 0 0 1 14 0v1"/></svg></span>
+      <img class="avatar" id="foto-asesor" alt="" width="72" height="72" hidden>
+      <div><p class="eyebrow" id="zona-etiqueta">Primer contacto</p><h2 id="asesor-nombre">Micaela te orienta</h2><p id="asesor-estado">Elegí una localidad para ver la atención disponible.</p></div>
+    </div>
+    <p>Tu primer contacto es con Micaela. Ella recibe el mensaje y deriva la consulta al asesor que te corresponde.</p>
+    <button class="button form-cta" id="continuar" type="submit" disabled>Continuar con mi consulta <svg width="20" height="20" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12h15m-6-6 6 6-6 6"/></svg></button>
+    <button class="text-button" id="no-encuentro" type="button">No encuentro mi localidad</button>
+  </form>
+  <div class="map-card">
+    <div class="map-viewport map-viewport--zonificacion" id="mapa" aria-label="Mapa interactivo de zonificación comercial de Misiones">
+      <div class="map-art map-art--zonificacion" id="mapa-arte"></div>
+      <div class="map-tools" aria-label="Zoom del mapa"><button type="button" data-zoom="1" aria-label="Acercar el mapa">+</button><button type="button" data-zoom="-1" aria-label="Alejar el mapa">−</button></div>
+    </div>
+    <p class="map-caption">Zonificación comercial de referencia en Misiones. Tocá una zona o un asesor en el mapa; las zonas se confirman al consultar.</p>
+  </div>
+</div>
+<noscript><p>Activá JavaScript para buscar tu localidad. También podés escribir a <a href="mailto:info@emana.com.ar">info@emana.com.ar</a>.</p></noscript>
+  </main>
+  <!-- emana:footer -->
+</body>
+</html>

@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="es-AR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#166c79">
+  <meta name="description" content="Prepará un mensaje de WhatsApp para consultar con Emana Perforaciones desde tu localidad.">
+  <title>Primer contacto | Emana Perforaciones</title>
+  <link rel="icon" type="image/svg+xml" href="/favicon.svg">
+  <script type="module" src="/src/site/main.js"></script>
+  <script type="module" src="/src/site/contact.js"></script>
+</head>
+<body data-page="/consulta/">
+  <!-- emana:header -->
+  <main id="contenido" class="shell page">
+    
+<div class="page-heading"><h1>Hablemos de tu proyecto.</h1><p class="lede">Completá tus datos y WhatsApp abre un mensaje preparado para Micaela.</p><!-- emana:phone --></div>
+<div class="contact-grid">
+  <form class="card contact-card" id="form-consulta" method="post">
+    <p id="contact-zone" class="chip">Elegí tu localidad para continuar</p>
+    <div class="field"><label for="nombre">Nombre y apellido</label><input name="nombre" id="nombre" required minlength="2" maxlength="100" placeholder="Ingresá tu nombre" autocomplete="name"></div>
+    <div class="field"><label for="telefono">Teléfono de contacto</label><input name="telefono" id="telefono" type="tel" required maxlength="30" placeholder="Ingresá tu número" autocomplete="tel"></div>
+    <div class="field"><label for="motivo">¿Qué necesitás?</label><select id="motivo" name="motivo" required><option>Perforación de agua</option><option>Bombeo solar</option><option>Instalación de bomba</option><option>Asesoramiento técnico</option><option>Otro</option></select></div>
+    <label class="check"><input type="checkbox" name="consentimiento" required> <span>Acepto que Emana use mis datos para responder esta consulta.</span></label>
+    <button class="button form-cta" id="registrar" type="submit" disabled>Abrir WhatsApp <svg width="20" height="20" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 15a3 3 0 0 1-3 3H9l-5 3 1-5a3 3 0 0 1-1-2V7a3 3 0 0 1 3-3h10a3 3 0 0 1 3 3Z"/><path d="M8 11h.01m4 0h.01m4 0h.01"/></svg></button>
+    <p id="consulta-estado" class="form-state" role="status" aria-live="polite"></p>
+    <a id="abrir-whatsapp" class="button" rel="noreferrer" hidden>Ir a WhatsApp <svg width="20" height="20" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 15a3 3 0 0 1-3 3H9l-5 3 1-5a3 3 0 0 1-1-2V7a3 3 0 0 1 3-3h10a3 3 0 0 1 3 3Z"/><path d="M8 11h.01m4 0h.01m4 0h.01"/></svg></a>
+    <a href="/zonas/" class="text-button" id="editar-zona">Volver a mi zona</a>
+  </form>
+  <aside class="message-card" aria-label="Vista previa del mensaje">
+    <p class="eyebrow">Vista previa del mensaje</p>
+    <div class="chat-header"><span class="avatar" ><svg width="20" height="20" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="8" r="3.5"/><path d="M5 20v-1a7 7 0 0 1 14 0v1"/></svg></span><div><strong>Micaela · Emana Perforaciones</strong><p>Primer contacto y derivación</p></div></div>
+    <p class="chat-bubble" id="mensaje-previo">Seleccioná tu localidad para preparar el mensaje.</p>
+    <p class="small">Podés revisar el mensaje y enviarlo en WhatsApp.</p>
+    <ol class="message-steps"><li>Datos completados</li><li>Mensaje listo</li><li>Derivación</li></ol>
+  </aside>
+</div>
+<noscript><p>Activá JavaScript para preparar tu consulta desde esta página.</p></noscript>
+  </main>
+  <!-- emana:footer -->
+</body>
+</html>

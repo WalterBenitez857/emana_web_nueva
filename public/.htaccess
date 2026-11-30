@@ -1,0 +1,19 @@
+# Seguridad
+Header always set X-Content-Type-Options "nosniff"
+Header always set X-Frame-Options "SAMEORIGIN"
+Header always set Referrer-Policy "strict-origin-when-cross-origin"
+Header always set Permissions-Policy "camera=(), microphone=(), geolocation=()"
+Header always set Content-Security-Policy "default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data:; media-src 'self'; frame-src 'self'; frame-ancestors 'self'; base-uri 'self'; form-action 'self' https://wa.me"
+
+# Caché de assets con hash de Vite (un año, inmutable)
+<FilesMatch "\.(js|css|woff2)$">
+  Header set Cache-Control "public, max-age=31536000, immutable"
+</FilesMatch>
+
+# Caché de imágenes y video (una semana)
+<FilesMatch "\.(webp|png|jpg|jpeg|svg|mp4|webm)$">
+  Header set Cache-Control "public, max-age=604800"
+</FilesMatch>
+
+# Página 404 personalizada
+ErrorDocument 404 /404.html

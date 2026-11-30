@@ -1,0 +1,84 @@
+<section class="explorer-section section-width" id="maquina" aria-labelledby="rig-title">
+  <div class="explorer-copy">
+    <h2 id="rig-title">Nuestra máquina.<br /><em>De cerca.</em></h2>
+    <p class="explorer-lead">
+      La perforadora de Emana, reconstruida a partir de sus referencias. Girala, separá sus
+      conjuntos y descubrí cómo trabajan.
+    </p>
+    <div class="explorer-part-detail">
+      <h3 id="rig-detail-title">Cabezal de rotación</h3>
+      <p id="rig-detail-text"></p>
+    </div>
+    <label class="select-label" for="rig-part">ELEGÍ UN COMPONENTE</label
+    ><select id="rig-part" aria-label="Elegir componente de la máquina de Emana"></select>
+    <div class="feed-control">
+      <label for="rig-feed">Avance del cabezal <output id="rig-feed-value">50%</output></label
+      ><input
+        type="range"
+        id="rig-feed"
+        min="0"
+        max="100"
+        value="50"
+        aria-label="Avance del cabezal sobre el mástil"
+      />
+    </div>
+    <button class="motion-button" id="rig-motion" aria-pressed="true">
+      <svg viewBox="0 0 24 24" aria-hidden="true">
+        <path d="M8 5v14M16 5v14" /></svg
+      ><span id="rig-motion-text">Pausar máquina</span>
+    </button>
+    <button class="text-btn" data-open-reference="rigReal">
+      Ver la máquina real de Emana
+      <svg viewBox="0 0 24 24" aria-hidden="true">
+        <path d="M5 19 19 5M5 5h14v14" />
+      </svg>
+    </button>
+    <p class="explorer-note">
+      Geometría visual basada en la foto y el render adjuntos. Los mecanismos internos no visibles
+      son esquemáticos.
+    </p>
+  </div>
+  <div class="explorer-view rig-view">
+    <div class="explorer-top">
+      <span>PERFORADORA EMANA</span>
+      <div class="segmented" role="group" aria-label="Vista de la máquina">
+        <button data-rig-mode="assembled" class="selected" aria-pressed="true">Armada</button
+        ><button data-rig-mode="exploded" aria-pressed="false">Despiece</button>
+      </div>
+    </div>
+    <div class="explorer-canvas">
+      <canvas
+        id="rig-canvas"
+        tabindex="0"
+        aria-label="Máquina de Emana en 3D. Arrastrá para girar, usá flechas y seleccioná una pieza con un clic."
+      ></canvas>
+      <div class="explorer-fallback" id="rig-fallback" hidden>
+        El visor 3D no está disponible. Podés consultar cada componente y abrir la foto real.
+      </div>
+      <span class="explorer-label" id="rig-selected-label">Cabezal de rotación</span>
+      <div class="scene-tools">
+        <button id="rig-zoom-in" aria-label="Acercar máquina">+</button
+        ><button id="rig-zoom-out" aria-label="Alejar máquina">−</button
+        ><button id="rig-reset" aria-label="Restablecer cámara de la máquina">
+          <svg viewBox="0 0 24 24" aria-hidden="true">
+            <path d="M4 10a8 8 0 1 1 1 8M4 4v6h6" />
+          </svg>
+        </button>
+      </div>
+      <div class="explorer-bottom">Arrastrá para girar · Tocá una pieza para conocerla</div>
+    </div>
+    <div class="machine-photo-strip">
+      <img
+        src="/assets/maquina-emana-real.jpg"
+        alt="La perforadora real de Emana sobre orugas, trabajando junto a un operador."
+        width="2048"
+        height="1152"
+        loading="lazy"
+      />
+      <div>
+        <strong>El equipo detrás de la experiencia.</strong
+        ><span>Mástil, orugas, apoyos y panel de mandos según las referencias de Emana.</span>
+      </div>
+    </div>
+  </div>
+</section>
