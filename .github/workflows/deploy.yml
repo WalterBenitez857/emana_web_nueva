@@ -1,0 +1,66 @@
+name: Deploy a DonWeb
+
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+concurrency:
+  group: deploy-donweb
+  cancel-in-progress: false
+
+permissions:
+  contents: read
+
+jobs:
+  deploy:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Descargar repositorio
+        uses: actions/checkout@v4
+
+      - name: Configurar Node 24
+        uses: actions/setup-node@v4
+        with:
+          node-version: "24"
+          cache: "npm"
+
+      - name: Instalar dependencias
+        run: npm ci
+
+      - name: Validar modelos 3D
+        run: npm run check
+
+      - name: Compilar sitio para producción
+        env:
+          VITE_WHATSAPP_NUMBER: ${{ secrets.VITE_WHATSAPP_NUMBER }}
+        run: |
+          if [ -z "$VITE_WHATSAPP_NUMBER" ]; then
+            echo "::error::Falta configurar el secret VITE_WHATSAPP_NUMBER en GitHub."
+            exit 1
+          fi
+          npm run build
+
+      - name: Verificar que .htaccess exista en dist/
+        run: test -f dist/.htaccess
+
+      - name: Publicar en DonWeb por FTP
+        uses: SamKirkland/FTP-Deploy-Action@v4.3.5
+        with:
+          server: ${{ secrets.FTP_SERVER }}
+          username: ${{ secrets.FTP_USERNAME }}
+          password: ${{ secrets.FTP_PASSWORD }}
+          protocol: ${{ vars.FTP_PROTOCOL || 'ftps' }}
+          security: loose
+          local-dir: ./dist/
+          server-dir: ${{ vars.FTP_SERVER_DIR || './' }}
+          exclude: |
+            **/.git*
+            **/.git*/**
+            **/node_modules/**
+            cgi-bin
+            cgi-bin/**
+            .well-known
+            .well-known/**
+            .tmb
+            .tmb/**
